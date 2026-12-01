@@ -89,7 +89,7 @@ reset_config()
 --- Deliberately wider than the schema's own boolean coercion, which accepts
 --- only 'true'/'false': this parser also accepts 'yes'/'no' and '1'/'0', and
 --- stays the source of every boolean value this filter reads, attribute or
---- option, whatever `checker:attributes`/`checker:options` reports about the
+--- option, whatever `checker:element`/`checker:options` reports about the
 --- same value.
 --- @param value any Raw metadata value (Pandoc Inlines, boolean, string, nil).
 --- @return boolean|nil True/false when parseable, nil when value is empty.
