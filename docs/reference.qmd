@@ -27,7 +27,7 @@ print("Folded, under a summary this cell set for itself.")
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `output-fold` | boolean | `false` | Folds this cell's output. Set to `false` to opt out when `collapse-all-outputs` is on. |
+| `output-fold` | boolean | | Folds this cell's output. Unset, the cell follows `collapse-all-outputs`. Set to `false` to opt out when `collapse-all-outputs` is on. |
 | `output-summary` | string | | The summary text for this cell. Overrides both `summary-template` and `summaries`. |
 | `output-open` | boolean | | Whether this cell starts open, overriding `default-open`. |
 
