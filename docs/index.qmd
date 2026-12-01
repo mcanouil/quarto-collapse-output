@@ -7,24 +7,45 @@ authors:
     orcid: "0000-0002-3396-4549"
     url: "https://mickael.canouil.fr"
 engine: jupyter
+page-layout: full
+title-block-style: none
+toc: false
+anchor-sections: false
 ---
 
-A single model summary can run to forty lines, and a document with a dozen of them becomes a document about its own output.
-Quarto folds source code with `code-fold`, but the output beneath it stays where it is.
+::: {.atelier-landing}
 
-`collapse-output` does the same for the output.
-A cell marked `output-fold: true` has its results wrapped in a `<details>` element, so the reader opens the ones they care about.
+::: {.atelier-hero .centred}
 
-## Installation
+::: {.atelier-hero-text}
 
-```bash
+[Quarto filter]{.atelier-eyebrow}
+
+# Collapse Output
+
+[Fold long cell output behind a summary.]{.atelier-lead}
+
+::: {.atelier-actions}
+
+[Get started](#quick-start){.btn .btn-primary .btn-lg}
+[See the examples](examples.qmd){.btn .btn-outline-primary .btn-lg}
+
+:::
+
+::: {.panel-tabset}
+
+## Terminal
+
+```{.bash filename="Terminal"}
 quarto add {{< var extension.reference >}}
 ```
 
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
-Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
+## Quarto Wizard
+
+Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
 
 ::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
 
@@ -33,6 +54,20 @@ Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto
 [VSCodium](vscodium://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in VSCodium using the Quarto Wizard extension."}
 
 :::
+
+:::
+
+:::
+
+:::
+
+:::
+
+A single model summary can run to forty lines, and a document with a dozen of them becomes a document about its own output.
+Quarto folds source code with `code-fold`, but the output beneath it stays where it is.
+
+`collapse-output` does the same for the output.
+A cell marked `output-fold: true` has its results wrapped in a `<details>` element, so the reader opens the ones they care about.
 
 ## Quick start
 
