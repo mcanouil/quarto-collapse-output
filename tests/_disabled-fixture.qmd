@@ -1,0 +1,18 @@
+---
+title: "Disabled fixture"
+format: html
+filters:
+  - collapse-output
+extensions:
+  collapse-output:
+    enabled: false
+---
+
+::: {.cell output-fold="true"}
+::: {.cell-output .cell-output-stdout}
+```
+line 1
+line 2
+```
+:::
+:::
