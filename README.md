@@ -14,6 +14,17 @@ This will install the extension under the `_extensions` subdirectory.
 
 If you are using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.collapse-output` in the front matter of a page.
+The extension then leaves that page unchanged.
+
+```yaml
+extensions:
+  collapse-output:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-collapse-output/>: every cell and document option, the two rendering methods, and folded output you can open.

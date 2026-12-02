@@ -1,0 +1,15 @@
+---
+title: "Enabled fixture"
+format: html
+filters:
+  - collapse-output
+---
+
+::: {.cell output-fold="true"}
+::: {.cell-output .cell-output-stdout}
+```
+line 1
+line 2
+```
+:::
+:::
