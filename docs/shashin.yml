@@ -1,0 +1,37 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-collapse-output"
+inputs:
+  - _samples
+  - ../_extensions/collapse-output
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+shots:
+  - name: collapse-clip
+    source: _output/collapse.html
+    kind: video
+    viewport: {width: 960, height: 540}
+    aria-label: "A reader opens a folded output and folds it again."
+    description: "A page shows a code cell with its output folded under the summary Standard Output (30 lines). The reader clicks the summary and 30 lines of training output open under the code. The page scrolls down to the end of the output and back up. The reader clicks the summary again and the output folds away."
+    steps:
+      - wait: 1000
+      - click: "details > summary"
+      - wait: 1800
+      - scroll: 300
+      - wait: 1500
+      - scroll: -300
+      - wait: 1000
+      - click: "details > summary"
+      - wait: 1500
+  - name: collapse-poster
+    source: _output/collapse.html
+    kind: html
+    viewport: {width: 960, height: 540}
+  - name: collapse-html-open
+    source: _output/collapse.html
+    kind: html
+    viewport: {width: 960, height: 540}
+    steps:
+      - click: "details > summary"

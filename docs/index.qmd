@@ -11,6 +11,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -60,6 +61,21 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+## See it in action
+
+The clip shows a code cell whose output is folded under a summary.
+The reader opens the output, scrolls to the end of it, and folds it again.
+
+{{< clip assets/gallery/collapse-clip.mp4 poster=assets/gallery/collapse-poster.png autoplay loop >}}
+
+::: {layout-ncol=2}
+
+![Output folded](assets/gallery/collapse-poster.png){group="html" fig-alt="A code cell of 30 lines of epoch and loss values. Under it, a single line reads Standard Output (30 lines) with a closed arrow." width="960" height="540" loading="lazy"}
+
+![Output open](assets/gallery/collapse-html-open.png){group="html" fig-alt="The same page with the summary open. Thirty lines of epoch and loss values show under the code cell, above the sentence that follows." width="960" height="540" loading="lazy"}
 
 :::
 
