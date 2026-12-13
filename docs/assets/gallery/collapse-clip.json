@@ -1,5 +1,5 @@
 {
   "aria-label": "A reader opens a folded output and folds it again.",
-  "description": "A page shows a code cell with its output folded under the summary Standard Output (30 lines). The reader clicks the summary and 30 lines of training output open under the code. The page scrolls down to the end of the output and back up. The reader clicks the summary again and the output folds away.",
-  "duration": 8.8
+  "description": "A page shows a code cell with its output folded under the summary Standard Output (30 lines). The reader clicks the summary and 30 lines of training output open under the code. The page scrolls down to the last line of output and the sentence after the cell, then back up. The reader clicks the summary again and the output folds away.",
+  "duration": 8.08
 }
