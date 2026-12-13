@@ -1,0 +1,29 @@
+---
+title: "Model summary"
+engine: jupyter
+jupyter: python3
+format:
+  html:
+    theme: cosmo
+    toc: false
+    output-file: collapse.html
+filters:
+  - collapse-output
+extensions:
+  collapse-output:
+    default-open: false
+    summary-template: "{type} ({lines} lines)"
+---
+
+A long summary of a fitted model would push the rest of the page out of view.
+The cell below folds its output, so the reader opens it only when they need it.
+
+```{python}
+#| echo: fenced
+#| output-fold: true
+
+for i in range(1, 31):
+    print(f"epoch {i:>2}: loss {1 / i:.4f}")
+```
+
+The text after the cell stays where it is.
