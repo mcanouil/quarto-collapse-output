@@ -82,6 +82,7 @@ A plot is display output rather than console text, so it is folded under its own
 #| echo: fenced
 #| output-fold: true
 #| output-summary: "The figure"
+#| fig-alt: "Line chart titled Squares: twelve points rise on a curve from 0 to 121."
 
 import matplotlib.pyplot as plt
 

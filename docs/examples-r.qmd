@@ -60,6 +60,7 @@ Output on the error stream is folded separately, under `summaries.stderr`, while
 #| echo: fenced
 #| output-fold: true
 #| output-summary: "The figure"
+#| fig-alt: "Scatter plot titled Speed and stopping distance: stopping distance grows with speed across the 50 cars."
 
 plot(cars, pch = 19, main = "Speed and stopping distance")
 ```
