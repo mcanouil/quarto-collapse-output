@@ -69,7 +69,7 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 The clip shows a code cell whose output is folded under a summary.
 The reader opens the output, scrolls to the end of it, and folds it again.
 
-{{< clip assets/gallery/collapse-clip.mp4 poster=assets/gallery/collapse-poster.png autoplay loop >}}
+{{< clip assets/gallery/collapse-clip.mp4 autoplay loop poster=assets/gallery/collapse-poster.png >}}
 
 A single model summary can run to forty lines, and a document with a dozen of them becomes a document about its own output.
 Quarto folds source code with `code-fold`, but the output beneath it stays where it is.
